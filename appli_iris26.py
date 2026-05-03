@@ -13,7 +13,7 @@ st.caption("this app predicts the flower type")
 option = st.selectbox('how would you like to use a prediction model',['','Input parameters directy','load a csv file'])
 
 def show_result():
-    model_iris=pickle.load(open(r'C:\Users\Admin\01_ipynb\02_MSDE_Course\MSDE7\MSDE7_ML\10_Labs_deploiement\Streamlit\modeliris7.pkl','rb'))
+    model_iris=pickle.load(open('modeliris7.pkl','rb'))
     st.header('Prediction :')
     st.write(model_iris.predict(df))
     st.header('Prediction probability:')
